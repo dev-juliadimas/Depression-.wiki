@@ -1,0 +1,44 @@
+| 01 | Tela Splash | Tela de início da aplicação
+
+<img width="288" height="624" alt="image" src="https://github.com/user-attachments/assets/113ee779-45f0-4c52-b775-6fbbcf765906" />
+
+| 02 | Login na tela | Tela onde se realiza o Login
+
+<img width="296" height="657" alt="image" src="https://github.com/user-attachments/assets/35d4f6c3-c8ec-42b2-b067-3f3d04cbd25a" />
+
+| 03 | Tela Cadastro | Tela onde se realiza o cadastro de novos usuários
+
+<img width="295" height="639" alt="image" src="https://github.com/user-attachments/assets/f7bada0c-a93d-42ac-839c-06bfb91b8313" />
+
+| 04 | Tela Home 01 | Tela do Gráfico aonde ainda não foi adicionada nenhuma informação
+
+<img width="337" height="730" alt="image" src="https://github.com/user-attachments/assets/39efab0d-07c0-4a14-b1b7-0ef4ba47a4a0" />
+
+| 05 | Tela de Controle | Tela onde o usuário vai responder como está se sentindo
+
+<img width="328" height="710" alt="image" src="https://github.com/user-attachments/assets/3654f093-a1ca-41ab-a4fe-80f43ff3cd9e" />
+
+| 06 | Tela Home 02 | Tela do Gráfico onde o usuário já inveja suas informações
+
+<img width="540" height="1200" alt="image" src="https://github.com/user-attachments/assets/6c950d9f-a712-41ac-9f85-4d872610e8c0" />
+
+| 07 | Tela de Notas | Tela de Notas onde o usuário pode criar suas notas
+
+<img width="342" height="741" alt="image" src="https://github.com/user-attachments/assets/aba4b452-e442-47aa-a8d8-a128dbc8f31d" />
+
+| 08 | Tela de bate-papo | Tela onde o usuário pode conversar com muitos usuários
+
+<img width="347" height="753" alt="image" src="https://github.com/user-attachments/assets/e00b8784-7149-4307-908d-9e2f55f73321" />
+
+| 09 | Tela de Enviar links | A tela onde o usuário pode enviar links para o administrador analisar
+
+<img width="347" height="753" alt="image" src="https://github.com/user-attachments/assets/3379c220-aa9c-4bfd-88bf-1ad17db5654e" />
+
+| 10 | Tela do Administrador | Tela onde o administrador vai analisar os links
+
+<img width="331" height="718" alt="image" src="https://github.com/user-attachments/assets/b1b5b421-a5d6-46cd-ab22-848bf74bab0d" />
+
+| 11 | Tela de informações | A tela onde o usuário pode visualizar links que outros usuários enviaram links e o administrador já os aceitou
+
+<img width="327" height="709" alt="image" src="https://github.com/user-attachments/assets/826e29e6-eba5-404e-bf05-0212c56f6eef" />
+[[url]]
