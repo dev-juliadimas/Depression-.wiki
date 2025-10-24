@@ -1,0 +1,1 @@
+Após realizado todos os passos descritos no tópico INSTALAÇÃO E COMPILAÇÃO, é só rodar a aplicação.
