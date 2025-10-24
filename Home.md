@@ -1,1 +1,1 @@
-Welcome to the Depression- wiki!
+O modelo a seguir descreve a documentação de um trabalho de conclusão de curso que é um software que deve ser utilizado no projeto 'Depressão;'. A documentação está publicada na seção wiki do projeto disponibilizado no gitlab.
