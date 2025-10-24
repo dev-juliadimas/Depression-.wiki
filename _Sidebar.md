@@ -6,7 +6,7 @@
     3. [Justificativa](#justificativa)
     4. [Requisitos](#requisitos)
     5. [Modelagem de Dados](#modelagem-de-dados)
-    6. [Design de Telas](#design-de-telas)
+    6. [Design de Telas](https://github.com/dev-juliadimas/Depression-/wiki/Design-de-Telas)
 2. [Software Desenvolvido](#software-desenvolvido)
     1. [Linguagem de Programação](#linguagem-de-programacao)
     2. [Persistência de Dados](#persistencia-de-dados)
